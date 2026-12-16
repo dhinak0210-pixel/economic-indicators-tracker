@@ -1,10 +1,10 @@
 {
-  "run_id": "0ebc8abcb8eb",
+  "run_id": "34bbca687757",
   "status": "SUCCESS",
-  "started_at": "2026-12-16T14:00:49.418072Z",
-  "completed_at": "2026-12-16T14:01:17.529442Z",
-  "duration_seconds": 28.111,
-  "last_successful_run": "2026-12-16T14:01:17.529442Z",
+  "started_at": "2026-12-16T14:02:54.705111Z",
+  "completed_at": "2026-12-16T14:02:59.630030Z",
+  "duration_seconds": 4.925,
+  "last_successful_run": "2026-12-16T14:02:59.630030Z",
   "preserved_previous_data": false,
   "total_records": 22785,
   "quality_score": 92.0,
@@ -13,7 +13,7 @@
     {
       "series_id": "FEDFUNDS",
       "status": "SUCCESS",
-      "observations_fetched": 323,
+      "observations_fetched": 2,
       "records_total": 323,
       "latest_observation_date": "2026-11-01",
       "error_type": null,
@@ -22,7 +22,7 @@
     {
       "series_id": "DGS10",
       "status": "SUCCESS",
-      "observations_fetched": 7031,
+      "observations_fetched": 11,
       "records_total": 7031,
       "latest_observation_date": "2026-12-14",
       "error_type": null,
@@ -31,7 +31,7 @@
     {
       "series_id": "CPIAUCSL",
       "status": "SUCCESS",
-      "observations_fetched": 323,
+      "observations_fetched": 2,
       "records_total": 323,
       "latest_observation_date": "2026-11-01",
       "error_type": null,
@@ -40,7 +40,7 @@
     {
       "series_id": "DEXINUS",
       "status": "SUCCESS",
-      "observations_fetched": 7030,
+      "observations_fetched": 11,
       "records_total": 7030,
       "latest_observation_date": "2026-12-11",
       "error_type": null,
@@ -49,7 +49,7 @@
     {
       "series_id": "DEXUSEU",
       "status": "SUCCESS",
-      "observations_fetched": 7030,
+      "observations_fetched": 11,
       "records_total": 7030,
       "latest_observation_date": "2026-12-11",
       "error_type": null,
@@ -58,7 +58,7 @@
     {
       "series_id": "UNRATE",
       "status": "SUCCESS",
-      "observations_fetched": 323,
+      "observations_fetched": 2,
       "records_total": 323,
       "latest_observation_date": "2026-11-01",
       "error_type": null,
@@ -67,7 +67,7 @@
     {
       "series_id": "GDP",
       "status": "SUCCESS",
-      "observations_fetched": 107,
+      "observations_fetched": 2,
       "records_total": 107,
       "latest_observation_date": "2026-07-01",
       "error_type": null,
