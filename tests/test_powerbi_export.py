@@ -81,6 +81,7 @@ def test_powerbi_m_and_dax_artifacts_present_and_safe() -> None:
         "Latest Indicator Value =",
         "Previous Available Indicator Value =",
         "Year-over-Year CPI Inflation =",
+        "Previous CPI YoY Inflation =",
         "Federal Funds Rate =",
         "Treasury Yield =",
         "Approximate Real Policy Rate =",

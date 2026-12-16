@@ -13,7 +13,7 @@
 3. Under **Refresh**, toggle **Configure a refresh schedule** ON:
    - Frequency: **Daily**
    - Time zone: **UTC**
-   - Time: **07:00 AM** (1 hour after the `06:00 UTC` GitHub Actions ETL).
+   - Time: **06:30 AM** (30 minutes after the `06:00 UTC` GitHub Actions ETL).
 4. Run **Refresh now** manually to verify zero credential or schema errors.
 
 ## 3. Public Portfolio Publishing (Publish to Web — Approval Required)

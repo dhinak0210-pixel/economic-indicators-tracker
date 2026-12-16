@@ -15,6 +15,7 @@ from economic_tracker.storage import (
     get_latest_observation_dates,
     load_observations_from_sqlite,
     upsert_observations_sqlite,
+    write_dashboard_series_json,
     write_economic_data_csv,
     write_economic_data_json,
 )
@@ -55,11 +56,17 @@ def test_write_csv_and_valid_json_with_nulls(tmp_path: Path) -> None:
 
     csv_path = tmp_path / "economic_data.csv"
     json_path = tmp_path / "economic_data.json"
+    dash_path = tmp_path / "dashboard_series.json"
     write_economic_data_csv(csv_path, df)
     write_economic_data_json(json_path, df, now)
+    write_dashboard_series_json(dash_path, df, now)
 
     assert csv_path.exists()
     parsed = json.loads(json_path.read_text(encoding="utf-8"))
     assert parsed["record_count"] == 2
     assert parsed["series"]["DGS10"][1]["value"] is None
     assert parsed["series"]["DGS10"][1]["is_missing"] is True
+
+    dash_parsed = json.loads(dash_path.read_text(encoding="utf-8"))
+    assert dash_parsed["record_count"] == 2
+    assert dash_parsed["series"]["DGS10"] == [["2024-01-01", 4.1], ["2024-01-02", None]]

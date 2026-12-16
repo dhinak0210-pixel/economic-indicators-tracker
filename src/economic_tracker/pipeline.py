@@ -24,6 +24,7 @@ from economic_tracker.storage import (
     load_previous_last_successful_run,
     record_pipeline_run_sqlite,
     upsert_observations_sqlite,
+    write_dashboard_series_json,
     write_economic_data_csv,
     write_economic_data_json,
     write_indicators_metadata_json,
@@ -135,6 +136,11 @@ def run_pipeline(
     write_economic_data_csv(settings.processed_dir / "economic_data.csv", processed_df)
     write_economic_data_json(
         settings.processed_dir / "economic_data.json",
+        processed_df,
+        generated_at=extraction.retrieval_timestamp,
+    )
+    write_dashboard_series_json(
+        settings.processed_dir / "dashboard_series.json",
         processed_df,
         generated_at=extraction.retrieval_timestamp,
     )

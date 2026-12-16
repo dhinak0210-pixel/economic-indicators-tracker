@@ -14,7 +14,8 @@ Because `FactEconomicObservations` contains **Daily** (`DGS10`, `DEXINUS`, `DEXU
 1. `Latest Indicator Value` — Latest non-missing observation in the active filter context.
 2. `Previous Available Indicator Value` — Second-most-recent valid observation date for the active indicator.
 3. `Year-over-Year CPI Inflation` — Latest `CPI_YOY_INFLATION` value.
-4. `Federal Funds Rate` — Latest `FEDFUNDS` value.
+4. `Previous CPI YoY Inflation` — Second-most-recent `CPI_YOY_INFLATION` observation for month-to-month inflation comparison.
+5. `Federal Funds Rate` — Latest `FEDFUNDS` value.
 5. `Treasury Yield` — Latest `DGS10` value.
 6. `Approximate Real Policy Rate` — Latest `APPROX_REAL_POLICY_RATE` (explicitly an approximation).
 7. `USD/INR Latest Value` — Latest `DEXINUS` value.

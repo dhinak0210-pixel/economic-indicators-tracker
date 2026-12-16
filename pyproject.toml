@@ -7,7 +7,7 @@ name = "economic-indicators-tracker"
 version = "1.0.0"
 description = "Global Economic Intelligence Platform - Automated FRED ETL, Data Quality Engine, and Interactive Dashboard"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 license = { text = "MIT" }
 authors = [
     { name = "Economic Intelligence Platform Team" }
@@ -49,7 +49,7 @@ fail_under = 80
 
 [tool.ruff]
 line-length = 100
-target-version = "py311"
+target-version = "py312"
 src = ["src", "tests"]
 
 [tool.ruff.lint]

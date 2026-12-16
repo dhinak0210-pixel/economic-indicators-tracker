@@ -5,6 +5,7 @@ on:
     branches: ["main"]
     paths:
       - "dashboard/**"
+      - "data/processed/dashboard_series.json"
       - "data/processed/economic_data.json"
       - "data/metadata/*.json"
       - ".github/workflows/deploy-pages.yml"
@@ -33,6 +34,9 @@ jobs:
         run: |
           mkdir -p _site/data/processed _site/data/metadata
           cp -r dashboard/* _site/
+          if [ -f data/processed/dashboard_series.json ]; then
+            cp data/processed/dashboard_series.json _site/data/processed/
+          fi
           if [ -f data/processed/economic_data.json ]; then
             cp data/processed/economic_data.json _site/data/processed/
           fi

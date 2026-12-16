@@ -1,2 +1,2 @@
 run_id,status,started_at,completed_at,duration_seconds,last_successful_run,preserved_previous_data,total_records,quality_score,quality_status,error_count,errors_summary
-60de7471ad97,SUCCESS,2026-12-16T14:17:49.501108+00:00,2026-12-16T14:17:59.692626+00:00,10.192,2026-12-16T14:17:59.692626+00:00,False,22785,92.0,WARN,0,
+16dfd2d00475,SUCCESS,2026-12-16T15:00:49.393237+00:00,2026-12-16T15:01:04.616400+00:00,15.223,2026-12-16T15:01:04.616400+00:00,False,22785,92.0,WARN,0,

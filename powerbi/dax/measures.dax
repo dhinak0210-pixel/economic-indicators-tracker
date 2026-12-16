@@ -64,6 +64,33 @@ CALCULATE(
     FactEconomicObservations[is_missing] = FALSE()
 )
 
+// 3b. Previous CPI YoY Inflation (second-most-recent CPI_YOY_INFLATION observation)
+Previous CPI YoY Inflation =
+VAR MaxDate =
+    CALCULATE(
+        MAX(FactEconomicObservations[observation_date]),
+        DimIndicator[series_id] = "CPI_YOY_INFLATION",
+        FactEconomicObservations[is_missing] = FALSE()
+    )
+VAR PrevDate =
+    CALCULATE(
+        MAX(FactEconomicObservations[observation_date]),
+        DimIndicator[series_id] = "CPI_YOY_INFLATION",
+        FactEconomicObservations[is_missing] = FALSE(),
+        FactEconomicObservations[observation_date] < MaxDate
+    )
+RETURN
+IF(
+    ISBLANK(PrevDate),
+    BLANK(),
+    CALCULATE(
+        AVERAGE(FactEconomicObservations[value]),
+        DimIndicator[series_id] = "CPI_YOY_INFLATION",
+        FactEconomicObservations[observation_date] = PrevDate,
+        FactEconomicObservations[is_missing] = FALSE()
+    )
+)
+
 // 4. Federal Funds Rate (Monthly native frequency)
 Federal Funds Rate =
 VAR MaxDate =

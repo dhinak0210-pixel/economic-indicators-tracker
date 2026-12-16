@@ -40,6 +40,7 @@ def test_full_pipeline_execution_and_idempotency(
     assert status_1.quality_status == "PASS"
     assert (tmp_settings.processed_dir / "economic_data.csv").exists()
     assert (tmp_settings.processed_dir / "economic_data.json").exists()
+    assert (tmp_settings.processed_dir / "dashboard_series.json").exists()
     assert (tmp_settings.metadata_dir / "indicators_metadata.json").exists()
     assert (tmp_settings.metadata_dir / "quality_report.json").exists()
     assert (tmp_settings.metadata_dir / "pipeline_status.json").exists()

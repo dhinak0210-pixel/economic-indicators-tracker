@@ -68,6 +68,35 @@ table FactEconomicObservations
 		formatString: 0.00"%"
 		displayFolder: Inflation
 
+	/// Second-most-recent 12-month Year-over-Year CPI inflation percentage.
+	measure 'Previous CPI YoY Inflation' =
+			VAR _maxDate =
+			    CALCULATE (
+			        MAX ( 'FactEconomicObservations'[observation_date] ),
+			        'DimIndicator'[series_id] = "CPI_YOY_INFLATION",
+			        'FactEconomicObservations'[is_missing] = FALSE ()
+			    )
+			VAR _prevDate =
+			    CALCULATE (
+			        MAX ( 'FactEconomicObservations'[observation_date] ),
+			        'DimIndicator'[series_id] = "CPI_YOY_INFLATION",
+			        'FactEconomicObservations'[is_missing] = FALSE (),
+			        'FactEconomicObservations'[observation_date] < _maxDate
+			    )
+			RETURN
+			    IF (
+			        ISBLANK ( _prevDate ),
+			        BLANK (),
+			        CALCULATE (
+			            AVERAGE ( 'FactEconomicObservations'[value] ),
+			            'DimIndicator'[series_id] = "CPI_YOY_INFLATION",
+			            'FactEconomicObservations'[observation_date] = _prevDate,
+			            'FactEconomicObservations'[is_missing] = FALSE ()
+			        )
+			    )
+		formatString: 0.00"%"
+		displayFolder: Inflation
+
 	/// Latest Federal Funds Effective Rate (FEDFUNDS, Monthly).
 	measure 'Federal Funds Rate' =
 			VAR _maxDate =

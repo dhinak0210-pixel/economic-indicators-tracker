@@ -23,11 +23,11 @@
                       "Entity": "FactEconomicObservations"
                     }
                   },
-                  "Property": "Previous Available Indicator Value"
+                  "Property": "Previous CPI YoY Inflation"
                 }
               },
-              "queryRef": "FactEconomicObservations.Previous Available Indicator Value",
-              "nativeQueryRef": "Previous Available Indicator Value"
+              "queryRef": "FactEconomicObservations.Previous CPI YoY Inflation",
+              "nativeQueryRef": "Previous CPI YoY Inflation"
             }
           ]
         }
