@@ -1,0 +1,157 @@
+// ============================================================================
+// DAX Measures — Global Economic Intelligence Platform
+// Frequency-aware measures: never mixes daily/monthly/quarterly periods blindly
+// ============================================================================
+
+// 1. Latest Indicator Value (in current filter context)
+Latest Indicator Value =
+VAR MaxValidDate =
+    CALCULATE(
+        MAX(FactEconomicObservations[observation_date]),
+        FactEconomicObservations[is_missing] = FALSE(),
+        NOT(ISBLANK(FactEconomicObservations[value]))
+    )
+RETURN
+IF(
+    ISBLANK(MaxValidDate),
+    BLANK(),
+    CALCULATE(
+        AVERAGE(FactEconomicObservations[value]),
+        FactEconomicObservations[observation_date] = MaxValidDate,
+        FactEconomicObservations[is_missing] = FALSE()
+    )
+)
+
+// 2. Previous Available Indicator Value (respects native observation dates)
+Previous Available Indicator Value =
+VAR MaxValidDate =
+    CALCULATE(
+        MAX(FactEconomicObservations[observation_date]),
+        FactEconomicObservations[is_missing] = FALSE(),
+        NOT(ISBLANK(FactEconomicObservations[value]))
+    )
+VAR PrevValidDate =
+    CALCULATE(
+        MAX(FactEconomicObservations[observation_date]),
+        FactEconomicObservations[is_missing] = FALSE(),
+        NOT(ISBLANK(FactEconomicObservations[value])),
+        FactEconomicObservations[observation_date] < MaxValidDate
+    )
+RETURN
+IF(
+    ISBLANK(PrevValidDate),
+    BLANK(),
+    CALCULATE(
+        AVERAGE(FactEconomicObservations[value]),
+        FactEconomicObservations[observation_date] = PrevValidDate,
+        FactEconomicObservations[is_missing] = FALSE()
+    )
+)
+
+// 3. Year-over-Year CPI Inflation (reads pre-validated derived series CPI_YOY_INFLATION)
+Year-over-Year CPI Inflation =
+VAR MaxDate =
+    CALCULATE(
+        MAX(FactEconomicObservations[observation_date]),
+        DimIndicator[series_id] = "CPI_YOY_INFLATION",
+        FactEconomicObservations[is_missing] = FALSE()
+    )
+RETURN
+CALCULATE(
+    AVERAGE(FactEconomicObservations[value]),
+    DimIndicator[series_id] = "CPI_YOY_INFLATION",
+    FactEconomicObservations[observation_date] = MaxDate,
+    FactEconomicObservations[is_missing] = FALSE()
+)
+
+// 4. Federal Funds Rate (Monthly native frequency)
+Federal Funds Rate =
+VAR MaxDate =
+    CALCULATE(
+        MAX(FactEconomicObservations[observation_date]),
+        DimIndicator[series_id] = "FEDFUNDS",
+        FactEconomicObservations[is_missing] = FALSE()
+    )
+RETURN
+CALCULATE(
+    AVERAGE(FactEconomicObservations[value]),
+    DimIndicator[series_id] = "FEDFUNDS",
+    FactEconomicObservations[observation_date] = MaxDate,
+    FactEconomicObservations[is_missing] = FALSE()
+)
+
+// 5. Treasury Yield (DGS10, Daily native frequency)
+Treasury Yield =
+VAR MaxDate =
+    CALCULATE(
+        MAX(FactEconomicObservations[observation_date]),
+        DimIndicator[series_id] = "DGS10",
+        FactEconomicObservations[is_missing] = FALSE()
+    )
+RETURN
+CALCULATE(
+    AVERAGE(FactEconomicObservations[value]),
+    DimIndicator[series_id] = "DGS10",
+    FactEconomicObservations[observation_date] = MaxDate,
+    FactEconomicObservations[is_missing] = FALSE()
+)
+
+// 6. Approximate Real Policy Rate (Approximation: FEDFUNDS - CPI YoY Inflation)
+Approximate Real Policy Rate =
+VAR MaxDate =
+    CALCULATE(
+        MAX(FactEconomicObservations[observation_date]),
+        DimIndicator[series_id] = "APPROX_REAL_POLICY_RATE",
+        FactEconomicObservations[is_missing] = FALSE()
+    )
+RETURN
+CALCULATE(
+    AVERAGE(FactEconomicObservations[value]),
+    DimIndicator[series_id] = "APPROX_REAL_POLICY_RATE",
+    FactEconomicObservations[observation_date] = MaxDate,
+    FactEconomicObservations[is_missing] = FALSE()
+)
+
+// 7. USD/INR Latest Value (DEXINUS, Daily native frequency)
+USD/INR Latest Value =
+VAR MaxDate =
+    CALCULATE(
+        MAX(FactEconomicObservations[observation_date]),
+        DimIndicator[series_id] = "DEXINUS",
+        FactEconomicObservations[is_missing] = FALSE()
+    )
+RETURN
+CALCULATE(
+    AVERAGE(FactEconomicObservations[value]),
+    DimIndicator[series_id] = "DEXINUS",
+    FactEconomicObservations[observation_date] = MaxDate,
+    FactEconomicObservations[is_missing] = FALSE()
+)
+
+// 8. USD/EUR Latest Value (DEXUSEU, Daily native frequency)
+USD/EUR Latest Value =
+VAR MaxDate =
+    CALCULATE(
+        MAX(FactEconomicObservations[observation_date]),
+        DimIndicator[series_id] = "DEXUSEU",
+        FactEconomicObservations[is_missing] = FALSE()
+    )
+RETURN
+CALCULATE(
+    AVERAGE(FactEconomicObservations[value]),
+    DimIndicator[series_id] = "DEXUSEU",
+    FactEconomicObservations[observation_date] = MaxDate,
+    FactEconomicObservations[is_missing] = FALSE()
+)
+
+// 9. Total Observation Count
+Total Observation Count =
+COUNTROWS(FactEconomicObservations)
+
+// 10. Last Successful Pipeline Run
+Last Successful Pipeline Run =
+MAX(PipelineStatus[last_successful_run])
+
+// 11. Data Quality Score
+Data Quality Score =
+MAX(PipelineStatus[quality_score])

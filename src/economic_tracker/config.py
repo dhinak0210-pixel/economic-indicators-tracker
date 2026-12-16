@@ -187,6 +187,10 @@ class Settings:
     def sqlite_db_path(self) -> Path:
         return self.processed_dir / "economic_tracker.db"
 
+    @property
+    def powerbi_data_dir(self) -> Path:
+        return self.project_root / "powerbi" / "data"
+
     @classmethod
     def from_env(cls, project_root: Path | None = None, require_api_key: bool = True) -> Settings:
         """Load settings from environment variables (and optional .env file)."""

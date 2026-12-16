@@ -1,0 +1,8 @@
+generated_at,overall_status,quality_score,total_checks,error_count,warning_count,info_count,check_name,severity,series_id,message
+2026-12-16T14:17:56.134619+00:00,WARN,92.0,10,0,2,5,missing_observations,INFO,DGS10,DGS10 has 291/7031 missing observations (4.1%).
+2026-12-16T14:17:56.134619+00:00,WARN,92.0,10,0,2,5,missing_observations,INFO,CPIAUCSL,CPIAUCSL has 1/323 missing observations (0.3%).
+2026-12-16T14:17:56.134619+00:00,WARN,92.0,10,0,2,5,missing_observations,INFO,DEXINUS,DEXINUS has 276/7030 missing observations (3.9%).
+2026-12-16T14:17:56.134619+00:00,WARN,92.0,10,0,2,5,missing_observations,INFO,DEXUSEU,DEXUSEU has 275/7030 missing observations (3.9%).
+2026-12-16T14:17:56.134619+00:00,WARN,92.0,10,0,2,5,missing_observations,INFO,UNRATE,UNRATE has 1/323 missing observations (0.3%).
+2026-12-16T14:17:56.134619+00:00,WARN,92.0,10,0,2,5,unexpected_large_value_change,WARNING,FEDFUNDS,FEDFUNDS had a single-period change of 150.00% (warn threshold: 100.0%).
+2026-12-16T14:17:56.134619+00:00,WARN,92.0,10,0,2,5,unexpected_large_value_change,WARNING,UNRATE,UNRATE had a single-period absolute change of 10.40 (warn threshold: 5.0).

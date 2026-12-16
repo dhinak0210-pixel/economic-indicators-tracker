@@ -16,6 +16,7 @@ from economic_tracker.extract import extract_all_indicators
 from economic_tracker.fred_client import FredClient
 from economic_tracker.logging_config import configure_logging
 from economic_tracker.models import PipelineStatus
+from economic_tracker.powerbi_export import export_powerbi_datasets
 from economic_tracker.quality import validate_dataset
 from economic_tracker.storage import (
     get_latest_observation_dates,
@@ -168,6 +169,13 @@ def run_pipeline(
     )
     write_pipeline_status_json(settings.metadata_dir / "pipeline_status.json", status)
     record_pipeline_run_sqlite(settings.sqlite_db_path, status)
+    export_powerbi_datasets(
+        output_dir=settings.powerbi_data_dir,
+        processed_df=processed_df,
+        metadata=metadata_list,
+        quality_report=quality_report,
+        pipeline_status=status,
+    )
 
     logger.info(
         "ETL pipeline completed with status=%s records=%d quality_score=%.2f",
