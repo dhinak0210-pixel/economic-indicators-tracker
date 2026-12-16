@@ -1,0 +1,69 @@
+name: Daily Economic ETL
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+    inputs:
+      full_refresh:
+        description: "Re-fetch full historical window from FRED"
+        required: false
+        default: "false"
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-etl
+  cancel-in-progress: false
+
+jobs:
+  run-etl:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@42375524e23c412d93fb67b49958b491fce71c38 # v5.4.0
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install pinned dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install -e . --no-deps
+
+      - name: Execute ETL pipeline
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: |
+          if [ -z "${FRED_API_KEY}" ]; then
+            echo "::error::FRED_API_KEY secret is not configured."
+            exit 1
+          fi
+          if [ "${{ github.event.inputs.full_refresh }}" = "true" ]; then
+            python -m economic_tracker.pipeline --full-refresh
+          else
+            python -m economic_tracker.pipeline
+          fi
+
+      - name: Validate quality report and dashboard compatibility
+        run: |
+          python -c "import json; r=json.load(open('data/metadata/quality_report.json')); assert r['error_count']==0, f'Quality errors: {r}'"
+          pytest tests/test_dashboard.py tests/test_security.py
+
+      - name: Commit updated public datasets if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/raw data/processed data/metadata
+          if git diff --staged --quiet; then
+            echo "No dataset changes to commit."
+          else
+            git commit -m "chore(data): daily FRED economic indicators update"
+            git push
+          fi

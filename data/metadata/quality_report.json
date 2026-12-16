@@ -1,0 +1,79 @@
+{
+  "generated_at": "2026-12-16T14:01:13.917895Z",
+  "overall_status": "WARN",
+  "quality_score": 92.0,
+  "total_checks": 10,
+  "error_count": 0,
+  "warning_count": 2,
+  "info_count": 5,
+  "issues": [
+    {
+      "check_name": "missing_observations",
+      "severity": "INFO",
+      "series_id": "DGS10",
+      "message": "DGS10 has 291/7031 missing observations (4.1%).",
+      "details": {
+        "missing_count": 291,
+        "total_count": 7031
+      }
+    },
+    {
+      "check_name": "missing_observations",
+      "severity": "INFO",
+      "series_id": "CPIAUCSL",
+      "message": "CPIAUCSL has 1/323 missing observations (0.3%).",
+      "details": {
+        "missing_count": 1,
+        "total_count": 323
+      }
+    },
+    {
+      "check_name": "missing_observations",
+      "severity": "INFO",
+      "series_id": "DEXINUS",
+      "message": "DEXINUS has 276/7030 missing observations (3.9%).",
+      "details": {
+        "missing_count": 276,
+        "total_count": 7030
+      }
+    },
+    {
+      "check_name": "missing_observations",
+      "severity": "INFO",
+      "series_id": "DEXUSEU",
+      "message": "DEXUSEU has 275/7030 missing observations (3.9%).",
+      "details": {
+        "missing_count": 275,
+        "total_count": 7030
+      }
+    },
+    {
+      "check_name": "missing_observations",
+      "severity": "INFO",
+      "series_id": "UNRATE",
+      "message": "UNRATE has 1/323 missing observations (0.3%).",
+      "details": {
+        "missing_count": 1,
+        "total_count": 323
+      }
+    },
+    {
+      "check_name": "unexpected_large_value_change",
+      "severity": "WARNING",
+      "series_id": "FEDFUNDS",
+      "message": "FEDFUNDS had a single-period change of 150.00% (warn threshold: 100.0%).",
+      "details": {
+        "max_pct_change": 150.0
+      }
+    },
+    {
+      "check_name": "unexpected_large_value_change",
+      "severity": "WARNING",
+      "series_id": "UNRATE",
+      "message": "UNRATE had a single-period absolute change of 10.40 (warn threshold: 5.0).",
+      "details": {
+        "max_abs_diff": 10.4
+      }
+    }
+  ]
+}

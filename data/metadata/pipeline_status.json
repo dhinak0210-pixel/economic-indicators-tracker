@@ -1,0 +1,78 @@
+{
+  "run_id": "0ebc8abcb8eb",
+  "status": "SUCCESS",
+  "started_at": "2026-12-16T14:00:49.418072Z",
+  "completed_at": "2026-12-16T14:01:17.529442Z",
+  "duration_seconds": 28.111,
+  "last_successful_run": "2026-12-16T14:01:17.529442Z",
+  "preserved_previous_data": false,
+  "total_records": 22785,
+  "quality_score": 92.0,
+  "quality_status": "WARN",
+  "series_statuses": [
+    {
+      "series_id": "FEDFUNDS",
+      "status": "SUCCESS",
+      "observations_fetched": 323,
+      "records_total": 323,
+      "latest_observation_date": "2026-11-01",
+      "error_type": null,
+      "error_message": null
+    },
+    {
+      "series_id": "DGS10",
+      "status": "SUCCESS",
+      "observations_fetched": 7031,
+      "records_total": 7031,
+      "latest_observation_date": "2026-12-14",
+      "error_type": null,
+      "error_message": null
+    },
+    {
+      "series_id": "CPIAUCSL",
+      "status": "SUCCESS",
+      "observations_fetched": 323,
+      "records_total": 323,
+      "latest_observation_date": "2026-11-01",
+      "error_type": null,
+      "error_message": null
+    },
+    {
+      "series_id": "DEXINUS",
+      "status": "SUCCESS",
+      "observations_fetched": 7030,
+      "records_total": 7030,
+      "latest_observation_date": "2026-12-11",
+      "error_type": null,
+      "error_message": null
+    },
+    {
+      "series_id": "DEXUSEU",
+      "status": "SUCCESS",
+      "observations_fetched": 7030,
+      "records_total": 7030,
+      "latest_observation_date": "2026-12-11",
+      "error_type": null,
+      "error_message": null
+    },
+    {
+      "series_id": "UNRATE",
+      "status": "SUCCESS",
+      "observations_fetched": 323,
+      "records_total": 323,
+      "latest_observation_date": "2026-11-01",
+      "error_type": null,
+      "error_message": null
+    },
+    {
+      "series_id": "GDP",
+      "status": "SUCCESS",
+      "observations_fetched": 107,
+      "records_total": 107,
+      "latest_observation_date": "2026-07-01",
+      "error_type": null,
+      "error_message": null
+    }
+  ],
+  "errors": []
+}

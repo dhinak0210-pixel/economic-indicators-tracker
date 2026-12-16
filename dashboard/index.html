@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Global Economic Intelligence Platform</title>
+  <meta name="description" content="Automated macroeconomic intelligence dashboard powered by official FRED data." />
+  <link rel="stylesheet" href="./css/styles.css" />
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js" defer></script>
+  <script src="./js/data-loader.js" defer></script>
+  <script src="./js/charts.js" defer></script>
+  <script src="./js/app.js" defer></script>
+</head>
+<body>
+  <header class="top-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true">GEI</div>
+        <div>
+          <h1>Global Economic Intelligence Platform</h1>
+          <p class="subtitle">Automated Macroeconomic Surveillance &bull; Official FRED Data</p>
+        </div>
+      </div>
+      <div class="header-meta">
+        <span id="pipeline-badge" class="status-pill status-loading">Loading status...</span>
+        <span id="last-updated-text" class="meta-text">Last ETL Run: --</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sub-nav" aria-label="Dashboard Sections">
+    <div class="container nav-scroll">
+      <a href="#overview">Overview</a>
+      <a href="#interest-rates">Interest Rates</a>
+      <a href="#inflation">Inflation</a>
+      <a href="#currencies">Currencies</a>
+      <a href="#employment">Employment</a>
+      <a href="#gdp">GDP</a>
+      <a href="#monitoring">Pipeline Monitoring</a>
+      <a href="#explorer">Data Explorer</a>
+    </div>
+  </nav>
+
+  <main class="container main-content">
+    <div id="global-banner" class="banner hidden" role="status" aria-live="polite"></div>
+
+    <!-- A. GLOBAL OVERVIEW -->
+    <section id="overview" class="dashboard-section">
+      <div class="section-header">
+        <div>
+          <h2>A. Global Macroeconomic Overview</h2>
+          <p class="section-desc">Latest available observations respecting each indicator's native publication frequency.</p>
+        </div>
+        <div class="timeframe-controls" role="group" aria-label="Global Chart Timeframe">
+          <button type="button" class="tf-btn" data-range="1Y">1Y</button>
+          <button type="button" class="tf-btn" data-range="5Y">5Y</button>
+          <button type="button" class="tf-btn active" data-range="10Y">10Y</button>
+          <button type="button" class="tf-btn" data-range="ALL">ALL</button>
+        </div>
+      </div>
+      <div id="kpi-grid" class="kpi-grid">
+        <div class="loading-state">Loading economic indicators...</div>
+      </div>
+    </section>
+
+    <!-- B. INTEREST RATE ANALYTICS -->
+    <section id="interest-rates" class="dashboard-section">
+      <div class="section-header">
+        <div>
+          <h2>B. Interest Rate Analytics</h2>
+          <p class="section-desc">Policy rate (FEDFUNDS), 10-Year Treasury Yield (DGS10), and Approximate Real Policy Rate (FEDFUNDS &minus; CPI YoY Inflation; approximation only).</p>
+        </div>
+      </div>
+      <div class="chart-grid-2">
+        <div class="card chart-card">
+          <h3>Federal Funds Rate &amp; 10Y Treasury Yield</h3>
+          <div id="chart-rates-comparison" class="plot-box"></div>
+        </div>
+        <div class="card chart-card">
+          <h3>Nominal Policy Rate vs. Approximate Real Policy Rate</h3>
+          <div id="chart-real-rate" class="plot-box"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. INFLATION ANALYTICS -->
+    <section id="inflation" class="dashboard-section">
+      <div class="section-header">
+        <div>
+          <h2>C. Inflation Analytics</h2>
+          <p class="section-desc">Consumer Price Index (CPIAUCSL) and derived Year-over-Year (YoY) inflation rate.</p>
+        </div>
+      </div>
+      <div class="chart-grid-2">
+        <div class="card chart-card">
+          <h3>CPI Year-over-Year Inflation (%)</h3>
+          <div id="chart-cpi-yoy" class="plot-box"></div>
+        </div>
+        <div class="card chart-card">
+          <h3>Consumer Price Index (Index 1982&ndash;1984=100)</h3>
+          <div id="chart-cpi-level" class="plot-box"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. CURRENCY ANALYTICS -->
+    <section id="currencies" class="dashboard-section">
+      <div class="section-header">
+        <div>
+          <h2>D. Currency Analytics</h2>
+          <p class="section-desc">Daily foreign exchange benchmarks: USD/INR (DEXINUS) and USD/EUR (DEXUSEU).</p>
+        </div>
+      </div>
+      <div id="currency-summary" class="summary-strip"></div>
+      <div class="chart-grid-2">
+        <div class="card chart-card">
+          <h3>Indian Rupees per US Dollar (DEXINUS)</h3>
+          <div id="chart-dexinus" class="plot-box"></div>
+        </div>
+        <div class="card chart-card">
+          <h3>US Dollars per Euro (DEXUSEU)</h3>
+          <div id="chart-dexuseu" class="plot-box"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. EMPLOYMENT ANALYTICS -->
+    <section id="employment" class="dashboard-section">
+      <div class="section-header">
+        <div>
+          <h2>E. Employment Analytics</h2>
+          <p class="section-desc">US Unemployment Rate (UNRATE, Monthly).</p>
+        </div>
+      </div>
+      <div class="card chart-card">
+        <h3>US Unemployment Rate (%)</h3>
+        <div id="chart-unrate" class="plot-box"></div>
+      </div>
+    </section>
+
+    <!-- F. GDP ANALYTICS -->
+    <section id="gdp" class="dashboard-section">
+      <div class="section-header">
+        <div>
+          <h2>F. GDP Analytics</h2>
+          <p class="section-desc">US Gross Domestic Product (GDP, Quarterly SAAR in Billions of USD) and derived YoY nominal change.</p>
+        </div>
+      </div>
+      <div class="chart-grid-2">
+        <div class="card chart-card">
+          <h3>US Nominal GDP (Billions of USD)</h3>
+          <div id="chart-gdp" class="plot-box"></div>
+        </div>
+        <div class="card chart-card">
+          <h3>GDP Year-over-Year Nominal Change (%)</h3>
+          <div id="chart-gdp-yoy" class="plot-box"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- G. DATA PIPELINE MONITORING -->
+    <section id="monitoring" class="dashboard-section">
+      <div class="section-header">
+        <div>
+          <h2>G. Data Pipeline &amp; Quality Monitoring</h2>
+          <p class="section-desc">Automated ETL health, data quality score, and per-indicator freshness status.</p>
+        </div>
+      </div>
+      <div id="monitoring-cards" class="monitoring-grid"></div>
+      <div class="card table-card">
+        <h3>Indicator Freshness &amp; Coverage</h3>
+        <div class="table-responsive">
+          <table id="metadata-table">
+            <thead>
+              <tr>
+                <th>Series ID</th>
+                <th>Indicator</th>
+                <th>Frequency</th>
+                <th>Latest Date</th>
+                <th>Latest Value</th>
+                <th>Records</th>
+                <th>Freshness</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="card table-card">
+        <h3>Data Quality Findings</h3>
+        <div id="quality-issues-list" class="issues-list"></div>
+      </div>
+    </section>
+
+    <!-- H. HISTORICAL DATA EXPLORER -->
+    <section id="explorer" class="dashboard-section">
+      <div class="section-header">
+        <div>
+          <h2>H. Historical Data Explorer</h2>
+          <p class="section-desc">Inspect individual series, filter date ranges, and export clean CSV data.</p>
+        </div>
+      </div>
+      <div class="card explorer-controls">
+        <div class="control-group">
+          <label for="explorer-series">Indicator</label>
+          <select id="explorer-series"></select>
+        </div>
+        <div class="control-group">
+          <label for="explorer-start">Start Date</label>
+          <input type="date" id="explorer-start" />
+        </div>
+        <div class="control-group">
+          <label for="explorer-end">End Date</label>
+          <input type="date" id="explorer-end" />
+        </div>
+        <div class="control-actions">
+          <button type="button" id="explorer-download-btn" class="btn-primary">Download CSV</button>
+        </div>
+      </div>
+      <div class="card chart-card">
+        <div id="chart-explorer" class="plot-box"></div>
+      </div>
+      <div class="card table-card">
+        <div class="table-header-row">
+          <h3>Observations (<span id="explorer-count">0</span>)</h3>
+          <span class="meta-text">Showing most recent 200 rows in table; CSV download includes full filtered range.</span>
+        </div>
+        <div class="table-responsive">
+          <table id="explorer-table">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Series ID</th>
+                <th>Value</th>
+                <th>Units</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        Source: Federal Reserve Economic Data (FRED), Federal Reserve Bank of St. Louis.
+        Derived metrics (CPI YoY Inflation and Approximate Real Policy Rate) are computed locally for analytical context.
+      </p>
+      <p class="footer-note">Zero-cost open-source architecture &bull; Automated via GitHub Actions &amp; GitHub Pages</p>
+    </div>
+  </footer>
+</body>
+</html>
