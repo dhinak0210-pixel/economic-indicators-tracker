@@ -1,0 +1,15 @@
+relationship 'FactEconomicObservations to DimIndicator'
+	fromColumn: FactEconomicObservations.series_id
+	toColumn: DimIndicator.series_id
+
+relationship 'FactEconomicObservations to DimDate'
+	fromColumn: FactEconomicObservations.observation_date
+	toColumn: DimDate.date
+
+relationship 'DimIndicator to DimFrequency'
+	fromColumn: DimIndicator.native_frequency
+	toColumn: DimFrequency.native_frequency
+
+relationship 'DimIndicator to DimDataSource'
+	fromColumn: DimIndicator.source
+	toColumn: DimDataSource.source

@@ -1,0 +1,112 @@
+/// Latest ETL pipeline execution status and metrics.
+table PipelineStatus
+
+	/// Timestamp of the last successful ETL pipeline execution.
+	measure 'Last Successful Pipeline Run' = MAX ( 'PipelineStatus'[last_successful_run] )
+		formatString: yyyy-mm-dd hh:nn
+		displayFolder: Monitoring
+
+	/// Latest 0-100 data quality validation score.
+	measure 'Data Quality Score' = MAX ( 'PipelineStatus'[quality_score] )
+		formatString: 0.0
+		displayFolder: Monitoring
+
+	column run_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: run_id
+
+	column status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: status
+
+	column started_at
+		dataType: dateTime
+		formatString: General Date
+		summarizeBy: none
+		sourceColumn: started_at
+
+	column completed_at
+		dataType: dateTime
+		formatString: General Date
+		summarizeBy: none
+		sourceColumn: completed_at
+
+	column duration_seconds
+		dataType: double
+		formatString: #,##0.00
+		summarizeBy: none
+		sourceColumn: duration_seconds
+
+	column last_successful_run
+		dataType: dateTime
+		formatString: General Date
+		summarizeBy: none
+		sourceColumn: last_successful_run
+
+	column preserved_previous_data
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: preserved_previous_data
+
+	column total_records
+		dataType: int64
+		formatString: #,##0
+		summarizeBy: none
+		sourceColumn: total_records
+
+	column quality_score
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: quality_score
+
+	column quality_status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: quality_status
+
+	column error_count
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: error_count
+
+	column errors_summary
+		dataType: string
+		summarizeBy: none
+		sourceColumn: errors_summary
+
+	partition PipelineStatus = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(
+				        Web.Contents(
+				            "https://raw.githubusercontent.com",
+				            [RelativePath = pGitHubOwner & "/" & pGitHubRepo & "/" & pBranch & "/" & pPowerBiDataPath & "/powerbi_pipeline_status.csv"]
+				        ),
+				        [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]
+				    ),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(
+				        PromotedHeaders,
+				        {
+				            {"run_id", type text},
+				            {"status", type text},
+				            {"started_at", type datetimezone},
+				            {"completed_at", type datetimezone},
+				            {"duration_seconds", type number},
+				            {"last_successful_run", type datetimezone},
+				            {"preserved_previous_data", type logical},
+				            {"total_records", Int64.Type},
+				            {"quality_score", type number},
+				            {"quality_status", type text},
+				            {"error_count", Int64.Type},
+				            {"errors_summary", type text}
+				        },
+				        "en-US"
+				    )
+				in
+				    Typed

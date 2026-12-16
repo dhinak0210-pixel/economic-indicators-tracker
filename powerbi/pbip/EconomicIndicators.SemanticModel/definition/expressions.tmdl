@@ -1,0 +1,7 @@
+expression pGitHubOwner = "dhinak0210-pixel" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+
+expression pGitHubRepo = "economic-indicators-tracker" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+
+expression pBranch = "main" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+
+expression pPowerBiDataPath = "powerbi/data" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]

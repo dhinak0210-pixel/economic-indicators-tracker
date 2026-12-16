@@ -13,14 +13,16 @@
 let
     fxLoadRawCsv = (FileName as text) as table =>
         let
-            Url = "https://raw.githubusercontent.com/"
-                & pGitHubOwner & "/"
+            RelPath = pGitHubOwner & "/"
                 & pGitHubRepo & "/"
                 & pBranch & "/"
                 & pPowerBiDataPath & "/"
                 & FileName,
             Source = Csv.Document(
-                Web.Contents(Url),
+                Web.Contents(
+                    "https://raw.githubusercontent.com",
+                    [RelativePath = RelPath]
+                ),
                 [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]
             ),
             PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars = true])

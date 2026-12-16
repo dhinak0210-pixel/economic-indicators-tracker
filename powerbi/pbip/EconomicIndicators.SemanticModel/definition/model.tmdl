@@ -1,0 +1,17 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+
+ref table FactEconomicObservations
+ref table DimIndicator
+ref table DimDate
+ref table DimFrequency
+ref table DimDataSource
+ref table PipelineStatus
+ref table QualityReport
+
+ref expression pGitHubOwner
+ref expression pGitHubRepo
+ref expression pBranch
+ref expression pPowerBiDataPath
