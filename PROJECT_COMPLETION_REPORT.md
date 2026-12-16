@@ -21,16 +21,19 @@ The **Global Economic Intelligence Platform** (`economic-indicators-tracker`) ha
 | FRED API Client (Retry, Backoff, Pagination, Errors) | PASS | 8 unit tests in `tests/test_fred_client.py` |
 | ETL Extraction, Transforms & Atomic Storage | PASS | `tests/test_transform.py`, `tests/test_storage.py`, `tests/test_pipeline.py` |
 | SQLite Idempotency & Last-Known-Good Preservation | PASS | Verified in `tests/test_pipeline.py` and `tests/test_storage.py` |
-| 10-Check Data Quality Engine | PASS | 5 tests in `tests/test_quality.py` |
+| 10-Check Data Quality Engine | PASS | 5 tests in `tests/test_quality.py`; live score `92.0/100` (`0` errors, `2` historical macro warnings) |
 | Responsive Dark-Navy Dashboard (Plotly.js) | PASS | `dashboard/index.html`, `css/styles.css`, `js/*.js`, `tests/test_dashboard.py` |
 | Secret Protection & Dependency Security Audit | PASS | `tests/test_security.py`, `pip-audit` (`No known vulnerabilities found`) |
 | Ruff Lint & Pytest Coverage (>=80%) | PASS | `ruff check` passed; 27/27 tests passed; 81.84% coverage |
 | Documentation (`README.md`, `SECURITY.md`, `docs/*`) | PASS | All 6 `docs/*.md` files + `README.md` + `SECURITY.md` created |
-| Live FRED API ETL Execution | NOT TESTED | `FRED_API_KEY` not present in local environment |
-| GitHub Actions Live Run & GitHub Pages URL | NOT TESTED | Repository not yet pushed to GitHub / secret not yet configured |
+| Live FRED API ETL Execution | PASS | 22,785 observations fetched & processed (`status=SUCCESS`) |
+| GitHub Actions Live Run (`CI`, `Daily Economic ETL`) | PASS | `CI` (`49814452184`) & `Daily Economic ETL` (`49814488208`) completed with `success` |
+| GitHub Pages Live Deployment | PASS | `Deploy Dashboard to GitHub Pages` (`49814875508`) `success`; HTTP 200 at `https://dhinak0210-pixel.github.io/economic-indicators-tracker/` |
 
-## 4. Test & Audit Evidence
+## 4. Live URLs & Test Evidence
 
+- **Repository URL**: <https://github.com/dhinak0210-pixel/economic-indicators-tracker> (Public)
+- **Live Dashboard URL**: <https://dhinak0210-pixel.github.io/economic-indicators-tracker/> (HTTP/2 200 verified)
 - **Ruff**: `ruff check src/ tests/` &rarr; `All checks passed!`
 - **Pytest**: `pytest --cov=src/economic_tracker --cov-report=term-missing` &rarr; `27 passed`, `81.84%` total coverage
 - **Dependency Audit**: `pip-audit -r requirements.txt` &rarr; `No known vulnerabilities found`
