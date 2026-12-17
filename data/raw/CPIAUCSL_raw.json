@@ -1,6 +1,6 @@
 {
   "series_id": "CPIAUCSL",
-  "retrieval_timestamp": "2026-12-16T15:00:49.407686+00:00",
+  "retrieval_timestamp": "2026-12-17T12:36:51.696633+00:00",
   "observation_start": "2026-10-18",
   "observation_count": 2,
   "pages_fetched": 1,
@@ -8,14 +8,14 @@
     {
       "date": "2026-10-01",
       "value": "337.476",
-      "realtime_start": "2026-12-16",
-      "realtime_end": "2026-12-16"
+      "realtime_start": "2026-12-17",
+      "realtime_end": "2026-12-17"
     },
     {
       "date": "2026-11-01",
       "value": "337.196",
-      "realtime_start": "2026-12-16",
-      "realtime_end": "2026-12-16"
+      "realtime_start": "2026-12-17",
+      "realtime_end": "2026-12-17"
     }
   ]
 }

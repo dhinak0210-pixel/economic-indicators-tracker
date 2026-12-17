@@ -1,13 +1,13 @@
 {
-  "run_id": "16dfd2d00475",
+  "run_id": "ee2f423f3343",
   "status": "SUCCESS",
-  "started_at": "2026-12-16T15:00:49.393237Z",
-  "completed_at": "2026-12-16T15:01:04.616400Z",
-  "duration_seconds": 15.223,
-  "last_successful_run": "2026-12-16T15:01:04.616400Z",
+  "started_at": "2026-12-17T12:36:51.681504Z",
+  "completed_at": "2026-12-17T12:36:55.435679Z",
+  "duration_seconds": 3.754,
+  "last_successful_run": "2026-12-17T12:36:55.435679Z",
   "preserved_previous_data": false,
-  "total_records": 22785,
-  "quality_score": 92.0,
+  "total_records": 22786,
+  "quality_score": 80.0,
   "quality_status": "WARN",
   "series_statuses": [
     {
@@ -22,9 +22,9 @@
     {
       "series_id": "DGS10",
       "status": "SUCCESS",
-      "observations_fetched": 11,
-      "records_total": 7031,
-      "latest_observation_date": "2026-12-14",
+      "observations_fetched": 12,
+      "records_total": 7032,
+      "latest_observation_date": "2026-12-15",
       "error_type": null,
       "error_message": null
     },

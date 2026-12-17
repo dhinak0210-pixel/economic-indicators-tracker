@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-16T15:00:59.621921Z",
+  "generated_at": "2026-12-17T12:36:53.738279Z",
   "overall_status": "WARN",
-  "quality_score": 92.0,
+  "quality_score": 80.0,
   "total_checks": 10,
   "error_count": 0,
-  "warning_count": 2,
+  "warning_count": 5,
   "info_count": 5,
   "issues": [
     {
       "check_name": "missing_observations",
       "severity": "INFO",
       "series_id": "DGS10",
-      "message": "DGS10 has 291/7031 missing observations (4.1%).",
+      "message": "DGS10 has 291/7032 missing observations (4.1%).",
       "details": {
         "missing_count": 291,
-        "total_count": 7031
+        "total_count": 7032
       }
     },
     {
@@ -74,6 +74,27 @@
       "details": {
         "max_abs_diff": 10.4
       }
+    },
+    {
+      "check_name": "stale_observations",
+      "severity": "WARNING",
+      "series_id": "FEDFUNDS",
+      "message": "FEDFUNDS observation is approaching staleness (last observation: 2026-11-01).",
+      "details": {}
+    },
+    {
+      "check_name": "stale_observations",
+      "severity": "WARNING",
+      "series_id": "CPIAUCSL",
+      "message": "CPIAUCSL observation is approaching staleness (last observation: 2026-11-01).",
+      "details": {}
+    },
+    {
+      "check_name": "stale_observations",
+      "severity": "WARNING",
+      "series_id": "UNRATE",
+      "message": "UNRATE observation is approaching staleness (last observation: 2026-11-01).",
+      "details": {}
     }
   ]
 }
