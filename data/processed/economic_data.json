@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T12:36:51.696633+00:00",
-  "record_count": 22786,
+  "generated_at": "2026-12-18T12:11:56.695269+00:00",
+  "record_count": 22787,
   "series_count": 9,
   "series": {
     "APPROX_REAL_POLICY_RATE": [
@@ -110177,6 +110177,11 @@
       {
         "date": "2026-12-15",
         "value": 4.84,
+        "is_missing": false
+      },
+      {
+        "date": "2026-12-16",
+        "value": 4.9,
         "is_missing": false
       }
     ],
@@ -334278,6 +334283,16 @@
       "indicator_name": "10-Year Treasury Yield",
       "observation_date": "2026-12-15",
       "value": 4.84,
+      "units": "Percent",
+      "native_frequency": "Daily",
+      "is_missing": false,
+      "is_derived": false
+    },
+    {
+      "series_id": "DGS10",
+      "indicator_name": "10-Year Treasury Yield",
+      "observation_date": "2026-12-16",
+      "value": 4.9,
       "units": "Percent",
       "native_frequency": "Daily",
       "is_missing": false,

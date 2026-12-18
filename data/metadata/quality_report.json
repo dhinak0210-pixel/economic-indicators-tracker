@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:36:53.738279Z",
+  "generated_at": "2026-12-18T12:11:58.329830Z",
   "overall_status": "WARN",
   "quality_score": 80.0,
   "total_checks": 10,
@@ -11,10 +11,10 @@
       "check_name": "missing_observations",
       "severity": "INFO",
       "series_id": "DGS10",
-      "message": "DGS10 has 291/7032 missing observations (4.1%).",
+      "message": "DGS10 has 291/7033 missing observations (4.1%).",
       "details": {
         "missing_count": 291,
-        "total_count": 7032
+        "total_count": 7033
       }
     },
     {
