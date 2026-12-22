@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:33:51.953108Z",
+  "generated_at": "2026-12-22T13:40:33.927607Z",
   "overall_status": "WARN",
   "quality_score": 80.0,
   "total_checks": 10,
@@ -11,10 +11,10 @@
       "check_name": "missing_observations",
       "severity": "INFO",
       "series_id": "DGS10",
-      "message": "DGS10 has 291/7034 missing observations (4.1%).",
+      "message": "DGS10 has 291/7035 missing observations (4.1%).",
       "details": {
         "missing_count": 291,
-        "total_count": 7034
+        "total_count": 7035
       }
     },
     {
@@ -31,20 +31,20 @@
       "check_name": "missing_observations",
       "severity": "INFO",
       "series_id": "DEXINUS",
-      "message": "DEXINUS has 276/7030 missing observations (3.9%).",
+      "message": "DEXINUS has 276/7035 missing observations (3.9%).",
       "details": {
         "missing_count": 276,
-        "total_count": 7030
+        "total_count": 7035
       }
     },
     {
       "check_name": "missing_observations",
       "severity": "INFO",
       "series_id": "DEXUSEU",
-      "message": "DEXUSEU has 275/7030 missing observations (3.9%).",
+      "message": "DEXUSEU has 275/7035 missing observations (3.9%).",
       "details": {
         "missing_count": 275,
-        "total_count": 7030
+        "total_count": 7035
       }
     },
     {
