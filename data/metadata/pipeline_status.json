@@ -1,12 +1,12 @@
 {
-  "run_id": "1af002d8d482",
+  "run_id": "a010be22cff6",
   "status": "SUCCESS",
-  "started_at": "2026-12-22T13:40:31.407300Z",
-  "completed_at": "2026-12-22T13:40:37.254344Z",
-  "duration_seconds": 5.847,
-  "last_successful_run": "2026-12-22T13:40:37.254344Z",
+  "started_at": "2026-12-23T13:19:00.613846Z",
+  "completed_at": "2026-12-23T13:19:06.116300Z",
+  "duration_seconds": 5.502,
+  "last_successful_run": "2026-12-23T13:19:06.116300Z",
   "preserved_previous_data": false,
-  "total_records": 22799,
+  "total_records": 22800,
   "quality_score": 80.0,
   "quality_status": "WARN",
   "series_statuses": [
@@ -23,8 +23,8 @@
       "series_id": "DGS10",
       "status": "SUCCESS",
       "observations_fetched": 12,
-      "records_total": 7035,
-      "latest_observation_date": "2026-12-18",
+      "records_total": 7036,
+      "latest_observation_date": "2026-12-21",
       "error_type": null,
       "error_message": null
     },
@@ -40,7 +40,7 @@
     {
       "series_id": "DEXINUS",
       "status": "SUCCESS",
-      "observations_fetched": 16,
+      "observations_fetched": 11,
       "records_total": 7035,
       "latest_observation_date": "2026-12-18",
       "error_type": null,
@@ -49,7 +49,7 @@
     {
       "series_id": "DEXUSEU",
       "status": "SUCCESS",
-      "observations_fetched": 16,
+      "observations_fetched": 11,
       "records_total": 7035,
       "latest_observation_date": "2026-12-18",
       "error_type": null,

@@ -1,105 +1,75 @@
 {
   "series_id": "DEXUSEU",
-  "retrieval_timestamp": "2026-12-22T13:40:31.418549+00:00",
-  "observation_start": "2026-11-27",
-  "observation_count": 16,
+  "retrieval_timestamp": "2026-12-23T13:19:00.624979+00:00",
+  "observation_start": "2026-12-04",
+  "observation_count": 11,
   "pages_fetched": 1,
   "observations": [
     {
-      "date": "2026-11-27",
-      "value": "1.0939",
-      "realtime_start": "2026-12-22",
-      "realtime_end": "2026-12-22"
-    },
-    {
-      "date": "2026-11-30",
-      "value": "1.0868",
-      "realtime_start": "2026-12-22",
-      "realtime_end": "2026-12-22"
-    },
-    {
-      "date": "2026-12-01",
-      "value": "1.0862",
-      "realtime_start": "2026-12-22",
-      "realtime_end": "2026-12-22"
-    },
-    {
-      "date": "2026-12-02",
-      "value": "1.0835",
-      "realtime_start": "2026-12-22",
-      "realtime_end": "2026-12-22"
-    },
-    {
-      "date": "2026-12-03",
-      "value": "1.0819",
-      "realtime_start": "2026-12-22",
-      "realtime_end": "2026-12-22"
-    },
-    {
       "date": "2026-12-04",
       "value": "1.0841",
-      "realtime_start": "2026-12-22",
-      "realtime_end": "2026-12-22"
+      "realtime_start": "2026-12-23",
+      "realtime_end": "2026-12-23"
     },
     {
       "date": "2026-12-07",
       "value": "1.0867",
-      "realtime_start": "2026-12-22",
-      "realtime_end": "2026-12-22"
+      "realtime_start": "2026-12-23",
+      "realtime_end": "2026-12-23"
     },
     {
       "date": "2026-12-08",
       "value": "1.0868",
-      "realtime_start": "2026-12-22",
-      "realtime_end": "2026-12-22"
+      "realtime_start": "2026-12-23",
+      "realtime_end": "2026-12-23"
     },
     {
       "date": "2026-12-09",
       "value": "1.0874",
-      "realtime_start": "2026-12-22",
-      "realtime_end": "2026-12-22"
+      "realtime_start": "2026-12-23",
+      "realtime_end": "2026-12-23"
     },
     {
       "date": "2026-12-10",
       "value": "1.0805",
-      "realtime_start": "2026-12-22",
-      "realtime_end": "2026-12-22"
+      "realtime_start": "2026-12-23",
+      "realtime_end": "2026-12-23"
     },
     {
       "date": "2026-12-11",
       "value": "1.079",
-      "realtime_start": "2026-12-22",
-      "realtime_end": "2026-12-22"
+      "realtime_start": "2026-12-23",
+      "realtime_end": "2026-12-23"
     },
     {
       "date": "2026-12-14",
       "value": "1.0742",
-      "realtime_start": "2026-12-22",
-      "realtime_end": "2026-12-22"
+      "realtime_start": "2026-12-23",
+      "realtime_end": "2026-12-23"
     },
     {
       "date": "2026-12-15",
       "value": "1.0762",
-      "realtime_start": "2026-12-22",
-      "realtime_end": "2026-12-22"
+      "realtime_start": "2026-12-23",
+      "realtime_end": "2026-12-23"
     },
     {
       "date": "2026-12-16",
       "value": "1.0674",
-      "realtime_start": "2026-12-22",
-      "realtime_end": "2026-12-22"
+      "realtime_start": "2026-12-23",
+      "realtime_end": "2026-12-23"
     },
     {
       "date": "2026-12-17",
       "value": "1.0713",
-      "realtime_start": "2026-12-22",
-      "realtime_end": "2026-12-22"
+      "realtime_start": "2026-12-23",
+      "realtime_end": "2026-12-23"
     },
     {
       "date": "2026-12-18",
       "value": "1.0693",
-      "realtime_start": "2026-12-22",
-      "realtime_end": "2026-12-22"
+      "realtime_start": "2026-12-23",
+      "realtime_end": "2026-12-23"
     }
   ]
 }

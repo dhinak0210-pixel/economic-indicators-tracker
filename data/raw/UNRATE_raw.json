@@ -1,6 +1,6 @@
 {
   "series_id": "UNRATE",
-  "retrieval_timestamp": "2026-12-22T13:40:31.418549+00:00",
+  "retrieval_timestamp": "2026-12-23T13:19:00.624979+00:00",
   "observation_start": "2026-10-18",
   "observation_count": 2,
   "pages_fetched": 1,
@@ -8,14 +8,14 @@
     {
       "date": "2026-10-01",
       "value": "4.1",
-      "realtime_start": "2026-12-17",
-      "realtime_end": "2026-12-17"
+      "realtime_start": "2026-12-20",
+      "realtime_end": "2026-12-20"
     },
     {
       "date": "2026-11-01",
       "value": "4",
-      "realtime_start": "2026-12-17",
-      "realtime_end": "2026-12-17"
+      "realtime_start": "2026-12-20",
+      "realtime_end": "2026-12-20"
     }
   ]
 }
