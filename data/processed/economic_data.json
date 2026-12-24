@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T13:19:00.624979+00:00",
-  "record_count": 22800,
+  "generated_at": "2026-12-24T13:28:17.573319+00:00",
+  "record_count": 22801,
   "series_count": 9,
   "series": {
     "APPROX_REAL_POLICY_RATE": [
@@ -110248,6 +110248,11 @@
         "date": "2026-12-21",
         "value": 5.02,
         "is_missing": false
+      },
+      {
+        "date": "2026-12-22",
+        "value": 5.02,
+        "is_missing": false
       }
     ],
     "FEDFUNDS": [
@@ -112400,7 +112405,7 @@
       },
       {
         "date": "2026-07-01",
-        "value": 33056.203,
+        "value": 33067.806,
         "is_missing": false
       }
     ],
@@ -334494,6 +334499,16 @@
       "is_derived": false
     },
     {
+      "series_id": "DGS10",
+      "indicator_name": "10-Year Treasury Yield",
+      "observation_date": "2026-12-22",
+      "value": 5.02,
+      "units": "Percent",
+      "native_frequency": "Daily",
+      "is_missing": false,
+      "is_derived": false
+    },
+    {
       "series_id": "FEDFUNDS",
       "indicator_name": "Federal Funds Rate",
       "observation_date": "2000-01-01",
@@ -338787,7 +338802,7 @@
       "series_id": "GDP",
       "indicator_name": "US Gross Domestic Product",
       "observation_date": "2026-07-01",
-      "value": 33056.203,
+      "value": 33067.806,
       "units": "Billions of Dollars",
       "native_frequency": "Quarterly",
       "is_missing": false,
