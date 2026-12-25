@@ -1,6 +1,6 @@
 {
   "series_id": "DEXINUS",
-  "retrieval_timestamp": "2026-12-24T13:28:17.573319+00:00",
+  "retrieval_timestamp": "2026-12-25T13:17:38.094551+00:00",
   "observation_start": "2026-12-04",
   "observation_count": 11,
   "pages_fetched": 1,
@@ -8,68 +8,68 @@
     {
       "date": "2026-12-04",
       "value": "92.97",
-      "realtime_start": "2026-12-24",
-      "realtime_end": "2026-12-24"
+      "realtime_start": "2026-12-25",
+      "realtime_end": "2026-12-25"
     },
     {
       "date": "2026-12-07",
       "value": "92.73",
-      "realtime_start": "2026-12-24",
-      "realtime_end": "2026-12-24"
+      "realtime_start": "2026-12-25",
+      "realtime_end": "2026-12-25"
     },
     {
       "date": "2026-12-08",
       "value": "92.54",
-      "realtime_start": "2026-12-24",
-      "realtime_end": "2026-12-24"
+      "realtime_start": "2026-12-25",
+      "realtime_end": "2026-12-25"
     },
     {
       "date": "2026-12-09",
       "value": "92.44",
-      "realtime_start": "2026-12-24",
-      "realtime_end": "2026-12-24"
+      "realtime_start": "2026-12-25",
+      "realtime_end": "2026-12-25"
     },
     {
       "date": "2026-12-10",
       "value": "92.67",
-      "realtime_start": "2026-12-24",
-      "realtime_end": "2026-12-24"
+      "realtime_start": "2026-12-25",
+      "realtime_end": "2026-12-25"
     },
     {
       "date": "2026-12-11",
       "value": "92.33",
-      "realtime_start": "2026-12-24",
-      "realtime_end": "2026-12-24"
+      "realtime_start": "2026-12-25",
+      "realtime_end": "2026-12-25"
     },
     {
       "date": "2026-12-14",
       "value": "92.18",
-      "realtime_start": "2026-12-24",
-      "realtime_end": "2026-12-24"
+      "realtime_start": "2026-12-25",
+      "realtime_end": "2026-12-25"
     },
     {
       "date": "2026-12-15",
       "value": "91.99",
-      "realtime_start": "2026-12-24",
-      "realtime_end": "2026-12-24"
+      "realtime_start": "2026-12-25",
+      "realtime_end": "2026-12-25"
     },
     {
       "date": "2026-12-16",
       "value": "92.09",
-      "realtime_start": "2026-12-24",
-      "realtime_end": "2026-12-24"
+      "realtime_start": "2026-12-25",
+      "realtime_end": "2026-12-25"
     },
     {
       "date": "2026-12-17",
       "value": "92.29",
-      "realtime_start": "2026-12-24",
-      "realtime_end": "2026-12-24"
+      "realtime_start": "2026-12-25",
+      "realtime_end": "2026-12-25"
     },
     {
       "date": "2026-12-18",
       "value": "92.31",
-      "realtime_start": "2026-12-24",
-      "realtime_end": "2026-12-24"
+      "realtime_start": "2026-12-25",
+      "realtime_end": "2026-12-25"
     }
   ]
 }
