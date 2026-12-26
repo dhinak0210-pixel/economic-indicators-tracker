@@ -1,11 +1,11 @@
 generated_at,overall_status,quality_score,total_checks,error_count,warning_count,info_count,check_name,severity,series_id,message
-2026-12-25T13:17:39.981240+00:00,WARN,80.0,10,0,5,5,missing_observations,INFO,DGS10,DGS10 has 291/7037 missing observations (4.1%).
-2026-12-25T13:17:39.981240+00:00,WARN,80.0,10,0,5,5,missing_observations,INFO,CPIAUCSL,CPIAUCSL has 1/323 missing observations (0.3%).
-2026-12-25T13:17:39.981240+00:00,WARN,80.0,10,0,5,5,missing_observations,INFO,DEXINUS,DEXINUS has 276/7035 missing observations (3.9%).
-2026-12-25T13:17:39.981240+00:00,WARN,80.0,10,0,5,5,missing_observations,INFO,DEXUSEU,DEXUSEU has 275/7035 missing observations (3.9%).
-2026-12-25T13:17:39.981240+00:00,WARN,80.0,10,0,5,5,missing_observations,INFO,UNRATE,UNRATE has 1/323 missing observations (0.3%).
-2026-12-25T13:17:39.981240+00:00,WARN,80.0,10,0,5,5,unexpected_large_value_change,WARNING,FEDFUNDS,FEDFUNDS had a single-period change of 150.00% (warn threshold: 100.0%).
-2026-12-25T13:17:39.981240+00:00,WARN,80.0,10,0,5,5,unexpected_large_value_change,WARNING,UNRATE,UNRATE had a single-period absolute change of 10.40 (warn threshold: 5.0).
-2026-12-25T13:17:39.981240+00:00,WARN,80.0,10,0,5,5,stale_observations,WARNING,FEDFUNDS,FEDFUNDS observation is approaching staleness (last observation: 2026-11-01).
-2026-12-25T13:17:39.981240+00:00,WARN,80.0,10,0,5,5,stale_observations,WARNING,CPIAUCSL,CPIAUCSL observation is approaching staleness (last observation: 2026-11-01).
-2026-12-25T13:17:39.981240+00:00,WARN,80.0,10,0,5,5,stale_observations,WARNING,UNRATE,UNRATE observation is approaching staleness (last observation: 2026-11-01).
+2026-12-26T12:37:51.147331+00:00,WARN,80.0,10,0,5,5,missing_observations,INFO,DGS10,DGS10 has 291/7037 missing observations (4.1%).
+2026-12-26T12:37:51.147331+00:00,WARN,80.0,10,0,5,5,missing_observations,INFO,CPIAUCSL,CPIAUCSL has 1/323 missing observations (0.3%).
+2026-12-26T12:37:51.147331+00:00,WARN,80.0,10,0,5,5,missing_observations,INFO,DEXINUS,DEXINUS has 276/7035 missing observations (3.9%).
+2026-12-26T12:37:51.147331+00:00,WARN,80.0,10,0,5,5,missing_observations,INFO,DEXUSEU,DEXUSEU has 275/7035 missing observations (3.9%).
+2026-12-26T12:37:51.147331+00:00,WARN,80.0,10,0,5,5,missing_observations,INFO,UNRATE,UNRATE has 1/323 missing observations (0.3%).
+2026-12-26T12:37:51.147331+00:00,WARN,80.0,10,0,5,5,unexpected_large_value_change,WARNING,FEDFUNDS,FEDFUNDS had a single-period change of 150.00% (warn threshold: 100.0%).
+2026-12-26T12:37:51.147331+00:00,WARN,80.0,10,0,5,5,unexpected_large_value_change,WARNING,UNRATE,UNRATE had a single-period absolute change of 10.40 (warn threshold: 5.0).
+2026-12-26T12:37:51.147331+00:00,WARN,80.0,10,0,5,5,stale_observations,WARNING,FEDFUNDS,FEDFUNDS observation is approaching staleness (last observation: 2026-11-01).
+2026-12-26T12:37:51.147331+00:00,WARN,80.0,10,0,5,5,stale_observations,WARNING,CPIAUCSL,CPIAUCSL observation is approaching staleness (last observation: 2026-11-01).
+2026-12-26T12:37:51.147331+00:00,WARN,80.0,10,0,5,5,stale_observations,WARNING,UNRATE,UNRATE observation is approaching staleness (last observation: 2026-11-01).
