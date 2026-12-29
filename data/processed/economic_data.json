@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T15:50:45.086787+00:00",
-  "record_count": 22801,
+  "generated_at": "2026-12-29T14:42:42.396837+00:00",
+  "record_count": 22811,
   "series_count": 9,
   "series": {
     "APPROX_REAL_POLICY_RATE": [
@@ -39889,6 +39889,26 @@
         "date": "2026-12-18",
         "value": 92.31,
         "is_missing": false
+      },
+      {
+        "date": "2026-12-21",
+        "value": 92.37,
+        "is_missing": false
+      },
+      {
+        "date": "2026-12-22",
+        "value": 92.76,
+        "is_missing": false
+      },
+      {
+        "date": "2026-12-23",
+        "value": 92.85,
+        "is_missing": false
+      },
+      {
+        "date": "2026-12-24",
+        "value": 92.84,
+        "is_missing": false
       }
     ],
     "DEXUSEU": [
@@ -75065,6 +75085,26 @@
       {
         "date": "2026-12-18",
         "value": 1.0693,
+        "is_missing": false
+      },
+      {
+        "date": "2026-12-21",
+        "value": 1.0695,
+        "is_missing": false
+      },
+      {
+        "date": "2026-12-22",
+        "value": 1.0703,
+        "is_missing": false
+      },
+      {
+        "date": "2026-12-23",
+        "value": 1.0673,
+        "is_missing": false
+      },
+      {
+        "date": "2026-12-24",
+        "value": 1.0711,
         "is_missing": false
       }
     ],
@@ -110252,6 +110292,16 @@
       {
         "date": "2026-12-22",
         "value": 5.02,
+        "is_missing": false
+      },
+      {
+        "date": "2026-12-23",
+        "value": 5.03,
+        "is_missing": false
+      },
+      {
+        "date": "2026-12-24",
+        "value": 5.04,
         "is_missing": false
       }
     ],
@@ -193789,6 +193839,46 @@
       "is_derived": false
     },
     {
+      "series_id": "DEXINUS",
+      "indicator_name": "USD / INR Exchange Rate",
+      "observation_date": "2026-12-21",
+      "value": 92.37,
+      "units": "INR per USD",
+      "native_frequency": "Daily",
+      "is_missing": false,
+      "is_derived": false
+    },
+    {
+      "series_id": "DEXINUS",
+      "indicator_name": "USD / INR Exchange Rate",
+      "observation_date": "2026-12-22",
+      "value": 92.76,
+      "units": "INR per USD",
+      "native_frequency": "Daily",
+      "is_missing": false,
+      "is_derived": false
+    },
+    {
+      "series_id": "DEXINUS",
+      "indicator_name": "USD / INR Exchange Rate",
+      "observation_date": "2026-12-23",
+      "value": 92.85,
+      "units": "INR per USD",
+      "native_frequency": "Daily",
+      "is_missing": false,
+      "is_derived": false
+    },
+    {
+      "series_id": "DEXINUS",
+      "indicator_name": "USD / INR Exchange Rate",
+      "observation_date": "2026-12-24",
+      "value": 92.84,
+      "units": "INR per USD",
+      "native_frequency": "Daily",
+      "is_missing": false,
+      "is_derived": false
+    },
+    {
       "series_id": "DEXUSEU",
       "indicator_name": "USD / EUR Exchange Rate",
       "observation_date": "2000-01-03",
@@ -264133,6 +264223,46 @@
       "indicator_name": "USD / EUR Exchange Rate",
       "observation_date": "2026-12-18",
       "value": 1.0693,
+      "units": "USD per EUR",
+      "native_frequency": "Daily",
+      "is_missing": false,
+      "is_derived": false
+    },
+    {
+      "series_id": "DEXUSEU",
+      "indicator_name": "USD / EUR Exchange Rate",
+      "observation_date": "2026-12-21",
+      "value": 1.0695,
+      "units": "USD per EUR",
+      "native_frequency": "Daily",
+      "is_missing": false,
+      "is_derived": false
+    },
+    {
+      "series_id": "DEXUSEU",
+      "indicator_name": "USD / EUR Exchange Rate",
+      "observation_date": "2026-12-22",
+      "value": 1.0703,
+      "units": "USD per EUR",
+      "native_frequency": "Daily",
+      "is_missing": false,
+      "is_derived": false
+    },
+    {
+      "series_id": "DEXUSEU",
+      "indicator_name": "USD / EUR Exchange Rate",
+      "observation_date": "2026-12-23",
+      "value": 1.0673,
+      "units": "USD per EUR",
+      "native_frequency": "Daily",
+      "is_missing": false,
+      "is_derived": false
+    },
+    {
+      "series_id": "DEXUSEU",
+      "indicator_name": "USD / EUR Exchange Rate",
+      "observation_date": "2026-12-24",
+      "value": 1.0711,
       "units": "USD per EUR",
       "native_frequency": "Daily",
       "is_missing": false,
@@ -334503,6 +334633,26 @@
       "indicator_name": "10-Year Treasury Yield",
       "observation_date": "2026-12-22",
       "value": 5.02,
+      "units": "Percent",
+      "native_frequency": "Daily",
+      "is_missing": false,
+      "is_derived": false
+    },
+    {
+      "series_id": "DGS10",
+      "indicator_name": "10-Year Treasury Yield",
+      "observation_date": "2026-12-23",
+      "value": 5.03,
+      "units": "Percent",
+      "native_frequency": "Daily",
+      "is_missing": false,
+      "is_derived": false
+    },
+    {
+      "series_id": "DGS10",
+      "indicator_name": "10-Year Treasury Yield",
+      "observation_date": "2026-12-24",
+      "value": 5.04,
       "units": "Percent",
       "native_frequency": "Daily",
       "is_missing": false,

@@ -1,6 +1,6 @@
 {
   "series_id": "GDP",
-  "retrieval_timestamp": "2026-12-28T15:50:45.086787+00:00",
+  "retrieval_timestamp": "2026-12-29T14:42:42.396837+00:00",
   "observation_start": "2026-06-17",
   "observation_count": 2,
   "pages_fetched": 1,
@@ -8,14 +8,14 @@
     {
       "date": "2026-04-01",
       "value": "32563.03",
-      "realtime_start": "2026-12-25",
-      "realtime_end": "2026-12-25"
+      "realtime_start": "2026-12-24",
+      "realtime_end": "2026-12-24"
     },
     {
       "date": "2026-07-01",
       "value": "33067.806",
-      "realtime_start": "2026-12-25",
-      "realtime_end": "2026-12-25"
+      "realtime_start": "2026-12-24",
+      "realtime_end": "2026-12-24"
     }
   ]
 }
